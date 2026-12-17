@@ -18,5 +18,18 @@
       "image_ids": [2]
   
     }
+  },
+  {
+    "db_version": 20260531,
+    "db_update": {
+      "image_ids": [2],
+      "drugs": [
+        {
+          "id": 2,
+          "package": "100-200",
+          "notify": 1
+        }
+  
+    }
   }
 ]
