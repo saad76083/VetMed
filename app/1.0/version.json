@@ -30,5 +30,18 @@
         }
       ]
     }
+  },
+  {
+    "db_version": 20260533,
+    "db_update": {
+      "drugs": [
+        {
+          "id": 7,
+          "name": "dillv",
+          "notify": 1,
+          "active":"kmnk"
+        }
+      ]
+    }
   }
 ]
