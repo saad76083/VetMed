@@ -50,5 +50,20 @@
         }
       ]
     }
+  },
+  {
+    "db_version": 20260534,
+    "db_update": {
+       "image_ids": [8],
+       "drugs": [
+        
+        {
+          "id": 8,
+          "name": "et",
+          "active":"kmnk",
+          "notify": 1
+        }
+      ]
+    }
   }
 ]
