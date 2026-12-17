@@ -34,10 +34,17 @@
   {
     "db_version": 20260533,
     "db_update": {
-      "drugs": [
+       "image_ids": [8],
+       "drugs": [
         {
           "id": 7,
           "name": "dillv",
+          "notify": 1,
+          "active":"kmnk"
+        },
+        {
+          "id": 8,
+          "name": "et",
           "notify": 1,
           "active":"kmnk"
         }
