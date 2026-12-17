@@ -52,7 +52,7 @@
     }
   },
   {
-    "db_version": 20260535,
+    "db_version": 20260536,
     "db_update": {
        "image_ids": [8],
        "drugs": [
@@ -60,6 +60,7 @@
         {
           "id": 8,
           "name": "et",
+          "package":"1-2-3"
                     "notify": 1,
           "active_principle":"kmnk"
         }
