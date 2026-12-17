@@ -20,7 +20,7 @@
     }
   },
   {
-    "db_version": 20260531,
+    "db_version": 20260532,
     "db_update": {
       "image_ids": [2],
       "drugs": [
