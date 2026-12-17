@@ -1,6 +1,58 @@
-لم يتم الانتهاء من صيانة ماكينة رص البيض
-لم يتم الانتهاء من صيانة حضانة 23 حتى الان
-
-\\tests-MacBook-Pro
-
-ملاحظة وجود نافق بالاقفاص بعد التحصين دفعة العميل على نور برجاء سرعة توفير فريق تحصين داخلى بدل الفريق الخارجى(تحصين يدوي)لوجود دفعات بها 2 تحصين  يتم أخذ 2 حقنة لنفس الكتكوت مما يؤدى إلى وجود نافق بكثرة
+[
+  {
+    "db_version": 20260530,
+    "db_update": {
+      "image_ids": [8581, 858, 2],
+      "drugs": [
+        {
+          "id": 2,
+          "package": "ov",
+          "notify": 1
+        },
+        {
+          "id": 858,
+          "name": "Nobilis wbs",
+          "active_principle": "dd",
+          "action": "vaccine",
+          "package": "ss",
+          "company": "ss",
+          "category": "Ca",
+          "description": "COMPOSITION\n- C",
+          "notify": 1
+        }
+      ]
+    }
+  },
+  {
+    "db_version": 20260531,
+    "db_update": {
+      "image_ids": [6],
+      "drugs": [
+        {
+          "id": 6,
+          "action": "ccccx",
+          "package": "100 ml vialhp",
+          "notify": 1
+        },
+        {
+          "id": 4,
+          "action": "cccc44x",
+          "notify": 0
+        }
+      ]
+    }
+  },
+  {
+    "db_version": 20260532,
+    "db_update": {
+      "image_ids": [2],
+      "drugs": [
+        {
+          "id": 2,
+          "package": "500 ml vial",
+          "notify": 1
+        }
+      ]
+    }
+  }
+]
