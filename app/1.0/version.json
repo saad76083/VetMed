@@ -62,5 +62,16 @@
 }
       ]
     }
+  },
+  {
+    "db_version": 20261217,
+    "db_update": {
+      "drugs": [
+        {
+          "id": 930,
+          "description": "COMPOSITION\nNobilis CAV P4 is a live, freeze-dried attenuated vaccine against chicken anaemia. Each dose of vaccine contains at least 3 log₁₀ TCID₅₀ of attenuated CAA virus strain Z6P4 grown on chick embryos. The vaccine pellet contains stabilizers and gentamicin.\n\nINDICATION:\nImmunization of healthy chickens against chicken anaemia.\n\nADMINISTRATION\n» For intramuscular or subcutaneous injection: Reconstitute the vaccine in Intervet's diluent {{Dilavia}}. Select amount of diluent to be used on number of doses per vial (200 ml per 1000 doses). Administer 0.2 ml of the vaccine by intramuscular or subcutaneous injection.\n\n» For application by the wingweb method: Reconstitute the vaccine in Intervet's diluent Unisolve. Select amount of diluent to be used on number of doses per vial (13 ml per 1000 doses). Dip the double needle before vaccination of each bird into the vaccine solution so that both grooves are filled. Insert the needle from beneath through the wingweb.\n\n» For application by the intramuscular or subcutaneous route in combination with Intervet's inactivated poultry vaccines: Reconstitute 1000 doses of Nobilis CAV P4 with 2 ml sterile PBS or Intervet Marek's diluent and inject aseptically into Intervet's inactivated poultry oil emulsion vaccine (1000 doses). Mix by shaking thoroughly the oil emulsion vaccine bottle. Administer 0.5 ml of the mixed vaccine by intramuscular or subcutaneous injection.\n\nVACCINATION PROGRAM\n• The optimum time and method of administration depend largely upon the local situation. Therefore, the advice of a veterinarian should be sought.\n• The vaccine can be administered to chickens from 6 weeks of age onwards. To make sure that adequate antibody levels are present at the onset of lay, breeding stock has to be vaccinated at least 6 weeks before this onset.\n• Vaccination against CAA can be combined with vaccination against REO (intramuscular or subcutaneous route) or with vaccination against Fowl pox (wingweb route) or with Intervet's inactivated poultry vaccines e.g. Nobilis REO+IB+G+ND and Nobilis RT+IBmulti+G+ND (intramuscular or subcutaneous route).\n\nIMMUNITY\nThe induction of high neutralizing antibody levels is generally dependent on the health and conditions of the birds. Hygiene and management also are important in the post vaccination period. Breeding stock has to be vaccinated at least 6 weeks before the expected onset of lay. If vaccination has been carried out correctly a protective antibody level will be maintained for at least one laying period.\n\nWITHDRAWAL PERIOD: nil.\n\nPRECAUTIONS\n- Wash and disinfect hands and equipment after vaccination.\n- Any surplus vaccine should be destroyed by burning or boiling.\n- Vaccinate healthy birds only.\n- The vaccine should be used within 4 hours after reconstitution.\n\nSTORAGE CONDITIONS\nStore in a dark place at between 2 and 8°C.\n\nPRESENTATIONS\nBoxes with vials each containing 500, 1000, 2500, 5000 or 10000 doses."
+        }
+      ]
+    }
   }
 ]
