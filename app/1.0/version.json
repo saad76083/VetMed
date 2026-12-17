@@ -52,18 +52,62 @@
     }
   },
   {
-    "db_version": 20260538,
+    "db_version": 20260539,
     "db_update": {
        "image_ids": [8],
        "drugs": [
-        
         {
-          "id": 8,
-          "name": "et",
-          "package":"1-2",
-          "category":"CaEqPt",
-                    "notify": 1,
-          "active_principle":"kmnk"
+          "id": 20,
+          "description": "Composition:
+Each 1 ml contains:
+- Dexamthasone Sodium Phosphate 2 mg
+
+Properties:
+- Dexamethasone is readily absorbed into tissue, and rapidly distributed to kidneys, liver, muscle, and intestines.
+- It is metabolized in the liver and primarily excreted by the kidneys.
+- Dexamethasone is a synthetic analogue of prednisolone, which has more potent anti-inflammatory properties and multiple hormonal and metabolic properties.
+- Modification in dexamethasone offers enhanced anti-inflammatory effect compared to older corticosteroids.
+- The dosage of dexamethasone required is markedly lower than that of prednisone and prednisolone.
+- Dexamethasone stimulates synthesis of enzymes required to decrease the inflammatory response.
+- Its primary efficacy is that of a strong anti-inflammatory, as well as an antialleric agent.
+- Besides being an anti-inflammatory, the drug will also suppress the immune response, stimulate bone marrow and influence fat, protein, and carbohydrate metabolism.
+- Dexamethasone is a long acting florinated glucorticoid with 25-30 times more potency than an equal weight of hydrocortisone.
+- It is faster acting with longer duration than the intermediate oral agents prednisone and prednisolone.
+
+Indications:
+- AVICORT is used as an anti-inflammatory agent in cattle, horses, cats & dogs. Also used as an aid in the treatment of primary bovine ketosis.
+- May be it used as supportive therapy in mastitis, metritis, traumatic gastritis, and pyelonephritis, while appropriate primary therapy is administered.
+- In these cases, the corticosteroid combats accompanying stress and enhances the feeling of general well-being.
+- Dexamethasone may also be used as supportive therapy in inflammatory conditions, such as snakebite, acute mastitis, shipping fever, and pneumonia.
+- Used intravenously in cases where emergency treatment is indicated, particularly shock and circulatory collapse, and burns.
+- Indications also include inflammatory conditions involving the joints (where bony changes and structural changes such as ankylosing joints, ruptured ligaments, sheaths, do not exist) and allergic, dermatologic, and other diseases known to be responsive to anti-inflammatory corticosteroids including nonspecific dermatitis.
+- Equine indications include the treatment of acute musculoskeletal inflammations, bursists, carpitis, tendinitis, myositis, sprains and as supportive therapy in fatigue, heat exhaustion and acute infectious diseases, and laminitis, also could be used in retained placenta provided primary cause is diagnosed and treated.
+
+Dosage:
+• intravenous or intramuscular injection.
+- Horses & Cattle: 1 ml per 25 kg body weight (80 mg/kg body weight), the dose could be repeated if necessary.
+- Dogs & Cats: 1 ml per 10 kg body weight (200 mg/kg body weight), the dose could be repeated if necessary.
+- For shock only: give 2-2.5 ml/kg (4-6 mg/ kg) Sub-Cutaneous, Intra-Muscular, Intra-Periotoneal.
+
+Withdrawal period
+- 21 days should be allowed after last treatment so that cattle can be slaughtered for human consumption.
+- 3 days should be allowed after last treatment so that milk for human consumption can be used.
+
+Contraindications:
+- Contraindicated in animals with renal disease and diabetes mellitus.
+- Not recommended for use in Pregnant animals.
+- Administration in late pregnancy may cause early parturition or abortion.
+
+Special Precautions & Untoward Reactions:
+- Use of the product in horses could induce laminitis and therefore careful observations during treatment should be made..
+- Corticosteroids may delay wound healing and the immunsuppressant actions may weaken resistance to or exacerbate existing infections, thus, anti-bacterial drug cover is usually required when steroids are used.
+- In prolonged treatment care should be taken to withdraw dose gradually.
+- Close veterinary supervision should be available during treatment.
+- Pharmaceutical form and package form: 2 mg/ml injectable solution in 50 ml and 100 ml amber glass bottles.
+
+Storage:
+- Store at a temperature below 30°C.
+- Store in dry place and away from light."
         }
       ]
     }
