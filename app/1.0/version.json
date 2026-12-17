@@ -52,7 +52,7 @@
     }
   },
   {
-    "db_version": 20260537,
+    "db_version": 20260538,
     "db_update": {
        "image_ids": [8],
        "drugs": [
